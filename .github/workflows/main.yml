@@ -1,0 +1,15 @@
+name: Email Test Workflow
+
+on:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v3
+
+      - name: 24f2008158@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
